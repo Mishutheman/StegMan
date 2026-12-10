@@ -37,6 +37,11 @@ int main(int argc, char const *argv[]) {
     printf("Examples:\n");
     printf("  stegMan -e -m \"Secret\" input.png -o output.png\n");
     printf("  stegMan -d output.png\n");
+    printf("  stegMan -h / --help");
+
+
+
+
     return 0;
   }
 
