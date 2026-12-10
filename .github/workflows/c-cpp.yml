@@ -1,0 +1,21 @@
+name: C/C++ CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Build StegMan
+      run: gcc -std=c11 -O2 -Wall -Wextra stegMan.c -o stegMan -lm
+
+    - name: Display help
+      run: ./stegMan --help
